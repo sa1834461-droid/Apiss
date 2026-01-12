@@ -1,0 +1,398 @@
+2025-12-20 16:53:08,714 - INFO - 🚀 Starting Flask API Server...
+2025-12-20 16:53:08,856 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.10.126:5001
+2025-12-20 16:53:08,857 - INFO - [33mPress CTRL+C to quit[0m
+2025-12-20 16:53:11,717 - INFO - 🚀 Main execution block started.
+2025-12-20 16:53:11,718 - INFO - 🎮 Starting TCP client for ID: 4128631399
+2025-12-20 16:53:14,114 - INFO - Token decoded and processed. Account ID: 13099974979
+2025-12-20 16:53:14,116 - INFO - Final token constructed successfully.
+2025-12-20 16:53:14,259 - INFO - ✅ TCP Bot is online and waiting for commands...
+2025-12-20 16:53:14,260 - INFO - 📋 Checking command queue every 2 seconds...
+2025-12-20 16:53:14,322 - INFO - ✅ Connected to port 39699 Host 202.81.106.143
+2026-01-11 23:03:17,096 - INFO - 🚀 Starting Flask API Server...
+2026-01-11 23:03:17,110 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-11 23:03:17,110 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-11 23:03:20,097 - INFO - 🚀 Main execution block started.
+2026-01-11 23:03:20,098 - INFO - 🎮 Starting TCP client for ID: 4128631399
+2026-01-11 23:03:23,366 - INFO - Token decoded and processed. Account ID: 13099974979
+2026-01-11 23:03:23,367 - INFO - Final token constructed successfully.
+2026-01-11 23:03:23,553 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-11 23:03:23,554 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-11 23:03:23,640 - INFO - ✅ Connected to port 39699 Host 202.81.106.143
+2026-01-11 23:03:48,613 - INFO - 127.0.0.1 - - [11/Jan/2026 23:03:48] "GET / HTTP/1.1" 200 -
+2026-01-11 23:03:49,339 - INFO - 127.0.0.1 - - [11/Jan/2026 23:03:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-11 23:04:07,038 - INFO - ✅ API Request 94a3701f: 5-squad for UID: 2565553713
+2026-01-11 23:04:07,040 - INFO - 127.0.0.1 - - [11/Jan/2026 23:04:07] "GET /5?uid=2565553713 HTTP/1.1" 200 -
+2026-01-11 23:04:07,573 - INFO - 📨 Processing: 5 for UID 2565553713 (Request: 94a3701f)
+2026-01-11 23:04:08,582 - INFO - ✅ Sent 5-player squad invite to 2565553713
+2026-01-11 23:04:14,587 - INFO - 🔙 Bot returned to solo mode.
+2026-01-11 23:05:08,635 - INFO - ⚠️ Shutdown signal received. Exiting.
+2026-01-11 23:05:12,758 - INFO - 🚀 Starting Flask API Server...
+2026-01-11 23:05:12,778 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-11 23:05:12,778 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-11 23:05:15,760 - INFO - 🚀 Main execution block started.
+2026-01-11 23:05:15,761 - INFO - 🎮 Starting TCP client for ID: 4375713382
+2026-01-11 23:05:17,715 - INFO - Token decoded and processed. Account ID: 14286378974
+2026-01-11 23:05:17,716 - INFO - Final token constructed successfully.
+2026-01-11 23:05:17,769 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-11 23:05:17,769 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-11 23:05:17,819 - INFO - ✅ Connected to port 39699 Host 202.81.106.103
+2026-01-11 23:05:34,441 - INFO - 127.0.0.1 - - [11/Jan/2026 23:05:34] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-11 23:05:58,517 - INFO - ✅ API Request cd018ba6: 5-squad for UID: 2565553713
+2026-01-11 23:05:58,519 - INFO - 192.168.0.9 - - [11/Jan/2026 23:05:58] "GET /5?uid=2565553713 HTTP/1.1" 200 -
+2026-01-11 23:05:58,729 - INFO - 192.168.0.9 - - [11/Jan/2026 23:05:58] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-11 23:05:59,779 - INFO - 📨 Processing: 5 for UID 2565553713 (Request: cd018ba6)
+2026-01-11 23:06:00,794 - INFO - ✅ Sent 5-player squad invite to 2565553713
+2026-01-11 23:06:06,796 - INFO - 🔙 Bot returned to solo mode.
+2026-01-11 23:07:08,979 - INFO - 192.168.0.9 - - [11/Jan/2026 23:07:08] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-11 23:07:11,447 - INFO - ✅ API Request 33800c68: 5-squad for UID: 2565553713
+2026-01-11 23:07:11,456 - INFO - 192.168.0.9 - - [11/Jan/2026 23:07:11] "GET /5?uid=2565553713 HTTP/1.1" 200 -
+2026-01-11 23:07:12,806 - INFO - 📨 Processing: 5 for UID 2565553713 (Request: 33800c68)
+2026-01-11 23:07:13,828 - INFO - ✅ Sent 5-player squad invite to 2565553713
+2026-01-11 23:07:19,836 - INFO - 🔙 Bot returned to solo mode.
+2026-01-11 23:07:32,998 - INFO - 192.168.0.9 - - [11/Jan/2026 23:07:32] "[33mGET /uid=2565553713 HTTP/1.1[0m" 404 -
+2026-01-11 23:07:54,609 - INFO - 127.0.0.1 - - [11/Jan/2026 23:07:54] "GET / HTTP/1.1" 200 -
+2026-01-11 23:07:57,702 - INFO - 127.0.0.1 - - [11/Jan/2026 23:07:57] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-11 23:08:23,142 - INFO - ✅ API Request eba37cd2: Squad Spam for UID: 2565553713
+2026-01-11 23:08:23,154 - INFO - 127.0.0.1 - - [11/Jan/2026 23:08:23] "GET /spm?uid=2565553713 HTTP/1.1" 200 -
+2026-01-11 23:08:23,851 - INFO - 📨 Processing: squad_spam for UID 2565553713 (Request: eba37cd2)
+2026-01-11 23:08:24,369 - INFO - 🎯 Squad spam cycle 1/30 completed for UID: 2565553713
+2026-01-11 23:08:24,882 - INFO - 🎯 Squad spam cycle 2/30 completed for UID: 2565553713
+2026-01-11 23:08:25,396 - INFO - 🎯 Squad spam cycle 3/30 completed for UID: 2565553713
+2026-01-11 23:08:25,911 - INFO - 🎯 Squad spam cycle 4/30 completed for UID: 2565553713
+2026-01-11 23:08:26,422 - INFO - 🎯 Squad spam cycle 5/30 completed for UID: 2565553713
+2026-01-11 23:08:26,927 - INFO - 🎯 Squad spam cycle 6/30 completed for UID: 2565553713
+2026-01-11 23:08:27,441 - INFO - 🎯 Squad spam cycle 7/30 completed for UID: 2565553713
+2026-01-11 23:08:27,950 - INFO - 🎯 Squad spam cycle 8/30 completed for UID: 2565553713
+2026-01-11 23:08:28,459 - INFO - 🎯 Squad spam cycle 9/30 completed for UID: 2565553713
+2026-01-11 23:08:28,970 - INFO - 🎯 Squad spam cycle 10/30 completed for UID: 2565553713
+2026-01-11 23:08:29,484 - INFO - 🎯 Squad spam cycle 11/30 completed for UID: 2565553713
+2026-01-11 23:08:29,993 - INFO - 🎯 Squad spam cycle 12/30 completed for UID: 2565553713
+2026-01-11 23:08:30,497 - INFO - 🎯 Squad spam cycle 13/30 completed for UID: 2565553713
+2026-01-11 23:08:31,002 - INFO - 🎯 Squad spam cycle 14/30 completed for UID: 2565553713
+2026-01-11 23:08:31,510 - INFO - 🎯 Squad spam cycle 15/30 completed for UID: 2565553713
+2026-01-11 23:08:32,017 - INFO - 🎯 Squad spam cycle 16/30 completed for UID: 2565553713
+2026-01-11 23:08:32,521 - INFO - 🎯 Squad spam cycle 17/30 completed for UID: 2565553713
+2026-01-11 23:08:33,043 - INFO - 🎯 Squad spam cycle 18/30 completed for UID: 2565553713
+2026-01-11 23:08:33,547 - INFO - 🎯 Squad spam cycle 19/30 completed for UID: 2565553713
+2026-01-11 23:08:34,055 - INFO - 🎯 Squad spam cycle 20/30 completed for UID: 2565553713
+2026-01-11 23:08:34,560 - INFO - 🎯 Squad spam cycle 21/30 completed for UID: 2565553713
+2026-01-11 23:08:35,064 - INFO - 🎯 Squad spam cycle 22/30 completed for UID: 2565553713
+2026-01-11 23:08:35,569 - INFO - 🎯 Squad spam cycle 23/30 completed for UID: 2565553713
+2026-01-11 23:08:36,074 - INFO - 🎯 Squad spam cycle 24/30 completed for UID: 2565553713
+2026-01-11 23:08:36,579 - INFO - 🎯 Squad spam cycle 25/30 completed for UID: 2565553713
+2026-01-11 23:08:37,084 - INFO - 🎯 Squad spam cycle 26/30 completed for UID: 2565553713
+2026-01-11 23:08:37,588 - INFO - 🎯 Squad spam cycle 27/30 completed for UID: 2565553713
+2026-01-11 23:08:38,092 - INFO - 🎯 Squad spam cycle 28/30 completed for UID: 2565553713
+2026-01-11 23:08:38,597 - INFO - 🎯 Squad spam cycle 29/30 completed for UID: 2565553713
+2026-01-11 23:08:39,102 - INFO - 🎯 Squad spam cycle 30/30 completed for UID: 2565553713
+2026-01-12 10:58:29,349 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 10:58:29,376 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 10:58:29,377 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 10:58:32,350 - INFO - 🚀 Main execution block started.
+2026-01-12 10:58:32,350 - INFO - 🎮 Starting TCP client for ID: 4334532223
+2026-01-12 10:58:33,948 - INFO - Token decoded and processed. Account ID: 14085116123
+2026-01-12 10:58:33,949 - INFO - Final token constructed successfully.
+2026-01-12 10:58:34,113 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 10:58:34,113 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 10:58:34,164 - INFO - ✅ Connected to port 39699 Host 202.81.106.41
+2026-01-12 11:00:21,959 - INFO - ✅ API Request 872fcbd1: 5-squad for UID: 2565553713
+2026-01-12 11:00:21,976 - INFO - 127.0.0.1 - - [12/Jan/2026 11:00:21] "GET /5?uid=2565553713 HTTP/1.1" 200 -
+2026-01-12 11:00:22,144 - INFO - 📨 Processing: 5 for UID 2565553713 (Request: 872fcbd1)
+2026-01-12 11:00:22,648 - INFO - 127.0.0.1 - - [12/Jan/2026 11:00:22] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-12 11:00:23,178 - INFO - ✅ Sent 5-player squad invite to 2565553713
+2026-01-12 11:00:29,208 - INFO - 🔙 Bot returned to solo mode.
+2026-01-12 11:00:54,667 - INFO - ✅ API Request 3796cbab: Squad Spam for UID: 2565553713
+2026-01-12 11:00:54,694 - INFO - 127.0.0.1 - - [12/Jan/2026 11:00:54] "GET /spm?uid=2565553713 HTTP/1.1" 200 -
+2026-01-12 11:00:55,216 - INFO - 📨 Processing: squad_spam for UID 2565553713 (Request: 3796cbab)
+2026-01-12 11:00:55,727 - INFO - 🎯 Squad spam cycle 1/30 completed for UID: 2565553713
+2026-01-12 11:00:56,231 - INFO - 🎯 Squad spam cycle 2/30 completed for UID: 2565553713
+2026-01-12 11:00:56,737 - INFO - 🎯 Squad spam cycle 3/30 completed for UID: 2565553713
+2026-01-12 11:00:57,241 - INFO - 🎯 Squad spam cycle 4/30 completed for UID: 2565553713
+2026-01-12 11:00:57,746 - INFO - 🎯 Squad spam cycle 5/30 completed for UID: 2565553713
+2026-01-12 11:00:58,251 - INFO - 🎯 Squad spam cycle 6/30 completed for UID: 2565553713
+2026-01-12 11:00:58,763 - INFO - 🎯 Squad spam cycle 7/30 completed for UID: 2565553713
+2026-01-12 11:00:59,285 - INFO - 🎯 Squad spam cycle 8/30 completed for UID: 2565553713
+2026-01-12 11:00:59,793 - INFO - 🎯 Squad spam cycle 9/30 completed for UID: 2565553713
+2026-01-12 11:01:00,298 - INFO - 🎯 Squad spam cycle 10/30 completed for UID: 2565553713
+2026-01-12 11:01:00,805 - INFO - 🎯 Squad spam cycle 11/30 completed for UID: 2565553713
+2026-01-12 11:01:01,311 - INFO - 🎯 Squad spam cycle 12/30 completed for UID: 2565553713
+2026-01-12 11:01:01,819 - INFO - 🎯 Squad spam cycle 13/30 completed for UID: 2565553713
+2026-01-12 11:01:02,324 - INFO - 🎯 Squad spam cycle 14/30 completed for UID: 2565553713
+2026-01-12 11:01:02,830 - INFO - 🎯 Squad spam cycle 15/30 completed for UID: 2565553713
+2026-01-12 11:01:03,334 - INFO - 🎯 Squad spam cycle 16/30 completed for UID: 2565553713
+2026-01-12 11:01:03,838 - INFO - 🎯 Squad spam cycle 17/30 completed for UID: 2565553713
+2026-01-12 11:01:04,343 - INFO - 🎯 Squad spam cycle 18/30 completed for UID: 2565553713
+2026-01-12 11:01:04,849 - INFO - 🎯 Squad spam cycle 19/30 completed for UID: 2565553713
+2026-01-12 11:01:05,355 - INFO - 🎯 Squad spam cycle 20/30 completed for UID: 2565553713
+2026-01-12 11:01:05,861 - INFO - 🎯 Squad spam cycle 21/30 completed for UID: 2565553713
+2026-01-12 11:01:06,365 - INFO - 🎯 Squad spam cycle 22/30 completed for UID: 2565553713
+2026-01-12 11:01:06,871 - INFO - 🎯 Squad spam cycle 23/30 completed for UID: 2565553713
+2026-01-12 11:01:07,388 - INFO - 🎯 Squad spam cycle 24/30 completed for UID: 2565553713
+2026-01-12 11:01:07,895 - INFO - 🎯 Squad spam cycle 25/30 completed for UID: 2565553713
+2026-01-12 11:01:08,399 - INFO - 🎯 Squad spam cycle 26/30 completed for UID: 2565553713
+2026-01-12 11:01:08,903 - INFO - 🎯 Squad spam cycle 27/30 completed for UID: 2565553713
+2026-01-12 11:01:09,407 - INFO - 🎯 Squad spam cycle 28/30 completed for UID: 2565553713
+2026-01-12 11:01:09,912 - INFO - 🎯 Squad spam cycle 29/30 completed for UID: 2565553713
+2026-01-12 11:01:10,416 - INFO - 🎯 Squad spam cycle 30/30 completed for UID: 2565553713
+2026-01-12 11:04:08,452 - INFO - ⚠️ Shutdown signal received. Exiting.
+2026-01-12 11:04:13,401 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 6 column 1 (char 128)
+2026-01-12 11:04:13,402 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:04:13,416 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 11:04:13,416 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 11:04:16,403 - INFO - 🚀 Main execution block started.
+2026-01-12 11:04:16,405 - ERROR - No accounts found in acces.txt
+2026-01-12 11:04:26,406 - WARNING - Initiating bot restart...
+2026-01-12 11:04:26,413 - ERROR - Error during pre-restart cleanup: (pid=22334)
+2026-01-12 11:04:27,324 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 6 column 1 (char 128)
+2026-01-12 11:04:27,325 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:04:30,326 - INFO - 🚀 Main execution block started.
+2026-01-12 11:04:30,326 - ERROR - No accounts found in acces.txt
+2026-01-12 11:04:40,327 - WARNING - Initiating bot restart...
+2026-01-12 11:04:40,366 - ERROR - Error during pre-restart cleanup: (pid=22334)
+2026-01-12 11:04:42,228 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 4 column 1 (char 122)
+2026-01-12 11:04:42,229 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:04:45,229 - INFO - 🚀 Main execution block started.
+2026-01-12 11:04:45,229 - ERROR - No accounts found in acces.txt
+2026-01-12 11:04:45,682 - INFO - ⚠️ Shutdown signal received. Exiting.
+2026-01-12 11:04:48,926 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 4 column 1 (char 122)
+2026-01-12 11:04:48,927 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:04:48,939 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 11:04:48,940 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 11:04:51,929 - INFO - 🚀 Main execution block started.
+2026-01-12 11:04:51,930 - ERROR - No accounts found in acces.txt
+2026-01-12 11:05:01,932 - WARNING - Initiating bot restart...
+2026-01-12 11:05:01,938 - ERROR - Error during pre-restart cleanup: (pid=25721)
+2026-01-12 11:05:03,179 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 4 column 1 (char 122)
+2026-01-12 11:05:03,180 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:05:06,181 - INFO - 🚀 Main execution block started.
+2026-01-12 11:05:06,182 - ERROR - No accounts found in acces.txt
+2026-01-12 11:05:16,183 - WARNING - Initiating bot restart...
+2026-01-12 11:05:16,189 - ERROR - Error during pre-restart cleanup: (pid=25721)
+2026-01-12 11:05:16,950 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 4 column 1 (char 122)
+2026-01-12 11:05:16,950 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:05:19,952 - INFO - 🚀 Main execution block started.
+2026-01-12 11:05:19,952 - ERROR - No accounts found in acces.txt
+2026-01-12 11:05:29,953 - WARNING - Initiating bot restart...
+2026-01-12 11:05:29,968 - ERROR - Error during pre-restart cleanup: (pid=25721)
+2026-01-12 11:05:30,700 - ERROR - Error loading accounts: Expecting property name enclosed in double quotes: line 4 column 1 (char 122)
+2026-01-12 11:05:30,701 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:05:33,701 - INFO - 🚀 Main execution block started.
+2026-01-12 11:05:33,702 - ERROR - No accounts found in acces.txt
+2026-01-12 11:05:36,457 - INFO - ⚠️ Shutdown signal received. Exiting.
+2026-01-12 11:05:38,749 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:05:38,770 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 11:05:38,771 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 11:05:41,750 - INFO - 🚀 Main execution block started.
+2026-01-12 11:05:41,751 - INFO - 🎮 Starting TCP client for ID: 4334532223
+2026-01-12 11:05:44,327 - INFO - Token decoded and processed. Account ID: 14085116123
+2026-01-12 11:05:44,328 - INFO - Final token constructed successfully.
+2026-01-12 11:05:44,403 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:05:44,404 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:05:44,456 - INFO - ✅ Connected to port 39699 Host 202.81.106.41
+2026-01-12 11:07:46,186 - ERROR - Error loading accounts: Expecting ':' delimiter: line 4 column 1 (char 56)
+2026-01-12 11:07:46,187 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:07:46,204 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 11:07:46,204 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 11:07:49,189 - INFO - 🚀 Main execution block started.
+2026-01-12 11:07:49,190 - ERROR - No accounts found in acces.txt
+2026-01-12 11:07:59,191 - WARNING - Initiating bot restart...
+2026-01-12 11:07:59,197 - ERROR - Error during pre-restart cleanup: (pid=2695)
+2026-01-12 11:08:00,350 - ERROR - Error loading accounts: Expecting ':' delimiter: line 4 column 1 (char 56)
+2026-01-12 11:08:00,351 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:08:03,352 - INFO - 🚀 Main execution block started.
+2026-01-12 11:08:03,352 - ERROR - No accounts found in acces.txt
+2026-01-12 11:08:10,531 - INFO - ⚠️ Shutdown signal received. Exiting.
+2026-01-12 11:08:12,574 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:08:12,592 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 11:08:12,593 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 11:08:15,574 - INFO - 🚀 Main execution block started.
+2026-01-12 11:08:15,575 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:08:17,291 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:08:17,292 - INFO - Final token constructed successfully.
+2026-01-12 11:08:17,347 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:08:17,348 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:08:17,592 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 11:54:37,248 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:54:37,260 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 11:54:37,260 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 11:54:40,249 - INFO - 🚀 Main execution block started.
+2026-01-12 11:54:40,250 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:54:41,849 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:54:41,850 - INFO - Final token constructed successfully.
+2026-01-12 11:54:41,901 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:54:41,901 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:54:41,960 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 11:54:48,911 - INFO - 127.0.0.1 - - [12/Jan/2026 11:54:48] "GET / HTTP/1.1" 200 -
+2026-01-12 11:54:49,854 - INFO - 127.0.0.1 - - [12/Jan/2026 11:54:49] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-12 11:54:51,353 - ERROR - Connection closed by remote host. Restarting.
+2026-01-12 11:54:51,354 - WARNING - Initiating bot restart...
+2026-01-12 11:54:51,365 - ERROR - Error during pre-restart cleanup: (pid=13604)
+2026-01-12 11:54:52,715 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:54:55,716 - INFO - 🚀 Main execution block started.
+2026-01-12 11:54:55,717 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:54:57,208 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:54:57,209 - INFO - Final token constructed successfully.
+2026-01-12 11:54:57,260 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:54:57,260 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:54:57,314 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 11:55:06,709 - ERROR - Connection closed by remote host. Restarting.
+2026-01-12 11:55:06,712 - WARNING - Initiating bot restart...
+2026-01-12 11:55:06,726 - ERROR - Error during pre-restart cleanup: (pid=13604)
+2026-01-12 11:55:08,069 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:55:11,070 - INFO - 🚀 Main execution block started.
+2026-01-12 11:55:11,071 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:55:12,358 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:55:12,359 - INFO - Final token constructed successfully.
+2026-01-12 11:55:12,410 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:55:12,410 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:55:12,464 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 11:55:21,673 - ERROR - Connection closed by remote host. Restarting.
+2026-01-12 11:55:21,674 - WARNING - Initiating bot restart...
+2026-01-12 11:55:21,690 - ERROR - Error during pre-restart cleanup: (pid=13604)
+2026-01-12 11:55:23,353 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:55:26,354 - INFO - 🚀 Main execution block started.
+2026-01-12 11:55:26,355 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:55:28,088 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:55:28,088 - INFO - Final token constructed successfully.
+2026-01-12 11:55:28,142 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:55:28,142 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:55:28,196 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 11:55:37,319 - ERROR - Connection closed by remote host. Restarting.
+2026-01-12 11:55:37,320 - WARNING - Initiating bot restart...
+2026-01-12 11:55:37,325 - ERROR - Error during pre-restart cleanup: (pid=13604)
+2026-01-12 11:55:38,445 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:55:41,446 - INFO - 🚀 Main execution block started.
+2026-01-12 11:55:41,447 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:55:42,971 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:55:42,972 - INFO - Final token constructed successfully.
+2026-01-12 11:55:43,028 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:55:43,029 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:55:43,082 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 11:55:52,602 - ERROR - Connection closed by remote host. Restarting.
+2026-01-12 11:55:52,603 - WARNING - Initiating bot restart...
+2026-01-12 11:55:52,610 - ERROR - Error during pre-restart cleanup: (pid=13604)
+2026-01-12 11:55:54,092 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 11:55:57,093 - INFO - 🚀 Main execution block started.
+2026-01-12 11:55:57,093 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 11:55:59,133 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 11:55:59,134 - INFO - Final token constructed successfully.
+2026-01-12 11:55:59,191 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 11:55:59,191 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 11:55:59,243 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 12:51:12,102 - INFO - 🚀 Starting Flask API Server...
+2026-01-12 12:51:12,114 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5901
+ * Running on http://192.168.0.9:5901
+2026-01-12 12:51:12,114 - INFO - [33mPress CTRL+C to quit[0m
+2026-01-12 12:51:15,104 - INFO - 🚀 Main execution block started.
+2026-01-12 12:51:15,104 - INFO - 🎮 Starting TCP client for ID: 4398290957
+2026-01-12 12:51:16,963 - INFO - Token decoded and processed. Account ID: 14397312111
+2026-01-12 12:51:16,963 - INFO - Final token constructed successfully.
+2026-01-12 12:51:17,094 - INFO - ✅ TCP Bot is online and waiting for commands...
+2026-01-12 12:51:17,095 - INFO - 📋 Checking command queue every 2 seconds...
+2026-01-12 12:51:17,150 - INFO - ✅ Connected to port 39699 Host 202.81.106.16
+2026-01-12 12:51:33,681 - INFO - 127.0.0.1 - - [12/Jan/2026 12:51:33] "GET / HTTP/1.1" 200 -
+2026-01-12 12:51:35,232 - INFO - ✅ API Request c0664905: Squad Spam for UID: 2565553713
+2026-01-12 12:51:35,234 - INFO - 127.0.0.1 - - [12/Jan/2026 12:51:35] "GET /spm?uid=2565553713 HTTP/1.1" 200 -
+2026-01-12 12:51:35,703 - INFO - 127.0.0.1 - - [12/Jan/2026 12:51:35] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-12 12:51:37,103 - INFO - 📨 Processing: squad_spam for UID 2565553713 (Request: c0664905)
+2026-01-12 12:51:37,616 - INFO - 🎯 Squad spam cycle 1/30 completed for UID: 2565553713
+2026-01-12 12:51:38,124 - INFO - 🎯 Squad spam cycle 2/30 completed for UID: 2565553713
+2026-01-12 12:51:38,634 - INFO - 🎯 Squad spam cycle 3/30 completed for UID: 2565553713
+2026-01-12 12:51:39,143 - INFO - 🎯 Squad spam cycle 4/30 completed for UID: 2565553713
+2026-01-12 12:51:39,651 - INFO - 🎯 Squad spam cycle 5/30 completed for UID: 2565553713
+2026-01-12 12:51:40,155 - INFO - 🎯 Squad spam cycle 6/30 completed for UID: 2565553713
+2026-01-12 12:51:40,660 - INFO - 🎯 Squad spam cycle 7/30 completed for UID: 2565553713
+2026-01-12 12:51:41,174 - INFO - 🎯 Squad spam cycle 8/30 completed for UID: 2565553713
+2026-01-12 12:51:41,685 - INFO - 🎯 Squad spam cycle 9/30 completed for UID: 2565553713
+2026-01-12 12:51:42,197 - INFO - 🎯 Squad spam cycle 10/30 completed for UID: 2565553713
+2026-01-12 12:51:42,706 - INFO - 🎯 Squad spam cycle 11/30 completed for UID: 2565553713
+2026-01-12 12:51:43,215 - INFO - 🎯 Squad spam cycle 12/30 completed for UID: 2565553713
+2026-01-12 12:51:43,727 - INFO - 🎯 Squad spam cycle 13/30 completed for UID: 2565553713
+2026-01-12 12:51:44,236 - INFO - 🎯 Squad spam cycle 14/30 completed for UID: 2565553713
+2026-01-12 12:51:44,746 - INFO - 🎯 Squad spam cycle 15/30 completed for UID: 2565553713
+2026-01-12 12:51:45,256 - INFO - 🎯 Squad spam cycle 16/30 completed for UID: 2565553713
+2026-01-12 12:51:45,762 - INFO - 🎯 Squad spam cycle 17/30 completed for UID: 2565553713
+2026-01-12 12:51:46,274 - INFO - 🎯 Squad spam cycle 18/30 completed for UID: 2565553713
+2026-01-12 12:51:46,778 - INFO - 🎯 Squad spam cycle 19/30 completed for UID: 2565553713
+2026-01-12 12:51:47,282 - INFO - 🎯 Squad spam cycle 20/30 completed for UID: 2565553713
+2026-01-12 12:51:47,792 - INFO - 🎯 Squad spam cycle 21/30 completed for UID: 2565553713
+2026-01-12 12:51:48,299 - INFO - 🎯 Squad spam cycle 22/30 completed for UID: 2565553713
+2026-01-12 12:51:48,813 - INFO - 🎯 Squad spam cycle 23/30 completed for UID: 2565553713
+2026-01-12 12:51:49,317 - INFO - 🎯 Squad spam cycle 24/30 completed for UID: 2565553713
+2026-01-12 12:51:49,821 - INFO - 🎯 Squad spam cycle 25/30 completed for UID: 2565553713
+2026-01-12 12:51:50,327 - INFO - 🎯 Squad spam cycle 26/30 completed for UID: 2565553713
+2026-01-12 12:51:50,832 - INFO - 🎯 Squad spam cycle 27/30 completed for UID: 2565553713
+2026-01-12 12:51:51,337 - INFO - 🎯 Squad spam cycle 28/30 completed for UID: 2565553713
+2026-01-12 12:51:51,840 - INFO - 🎯 Squad spam cycle 29/30 completed for UID: 2565553713
+2026-01-12 12:51:52,345 - INFO - 🎯 Squad spam cycle 30/30 completed for UID: 2565553713
+2026-01-12 12:52:07,590 - INFO - 127.0.0.1 - - [12/Jan/2026 12:52:07] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2026-01-12 12:52:10,798 - INFO - ✅ API Request 144ddd79: Squad Spam for UID: 2565553713
+2026-01-12 12:52:10,809 - INFO - 127.0.0.1 - - [12/Jan/2026 12:52:10] "GET /spm?uid=2565553713 HTTP/1.1" 200 -
+2026-01-12 12:52:12,356 - INFO - 📨 Processing: squad_spam for UID 2565553713 (Request: 144ddd79)
+2026-01-12 12:52:12,906 - INFO - 🎯 Squad spam cycle 1/30 completed for UID: 2565553713
+2026-01-12 12:52:13,413 - INFO - 🎯 Squad spam cycle 2/30 completed for UID: 2565553713
+2026-01-12 12:52:13,918 - INFO - 🎯 Squad spam cycle 3/30 completed for UID: 2565553713
+2026-01-12 12:52:14,423 - INFO - 🎯 Squad spam cycle 4/30 completed for UID: 2565553713
+2026-01-12 12:52:14,929 - INFO - 🎯 Squad spam cycle 5/30 completed for UID: 2565553713
+2026-01-12 12:52:15,437 - INFO - 🎯 Squad spam cycle 6/30 completed for UID: 2565553713
+2026-01-12 12:52:15,942 - INFO - 🎯 Squad spam cycle 7/30 completed for UID: 2565553713
+2026-01-12 12:52:16,446 - INFO - 🎯 Squad spam cycle 8/30 completed for UID: 2565553713
+2026-01-12 12:52:16,955 - INFO - 🎯 Squad spam cycle 9/30 completed for UID: 2565553713
+2026-01-12 12:52:17,461 - INFO - 🎯 Squad spam cycle 10/30 completed for UID: 2565553713
+2026-01-12 12:52:17,968 - INFO - 🎯 Squad spam cycle 11/30 completed for UID: 2565553713
+2026-01-12 12:52:18,473 - INFO - 🎯 Squad spam cycle 12/30 completed for UID: 2565553713
+2026-01-12 12:52:18,982 - INFO - 🎯 Squad spam cycle 13/30 completed for UID: 2565553713
+2026-01-12 12:52:19,490 - INFO - 🎯 Squad spam cycle 14/30 completed for UID: 2565553713
+2026-01-12 12:52:19,998 - INFO - 🎯 Squad spam cycle 15/30 completed for UID: 2565553713
+2026-01-12 12:52:20,507 - INFO - 🎯 Squad spam cycle 16/30 completed for UID: 2565553713
+2026-01-12 12:52:21,015 - INFO - 🎯 Squad spam cycle 17/30 completed for UID: 2565553713
+2026-01-12 12:52:21,526 - INFO - 🎯 Squad spam cycle 18/30 completed for UID: 2565553713
+2026-01-12 12:52:22,035 - INFO - 🎯 Squad spam cycle 19/30 completed for UID: 2565553713
+2026-01-12 12:52:22,543 - INFO - 🎯 Squad spam cycle 20/30 completed for UID: 2565553713
+2026-01-12 12:52:23,052 - INFO - 🎯 Squad spam cycle 21/30 completed for UID: 2565553713
+2026-01-12 12:52:23,560 - INFO - 🎯 Squad spam cycle 22/30 completed for UID: 2565553713
+2026-01-12 12:52:24,067 - INFO - 🎯 Squad spam cycle 23/30 completed for UID: 2565553713
+2026-01-12 12:52:24,572 - INFO - 🎯 Squad spam cycle 24/30 completed for UID: 2565553713
+2026-01-12 12:52:25,079 - INFO - 🎯 Squad spam cycle 25/30 completed for UID: 2565553713
+2026-01-12 12:52:25,595 - INFO - 🎯 Squad spam cycle 26/30 completed for UID: 2565553713
+2026-01-12 12:52:26,103 - INFO - 🎯 Squad spam cycle 27/30 completed for UID: 2565553713
+2026-01-12 12:52:26,618 - INFO - 🎯 Squad spam cycle 28/30 completed for UID: 2565553713
+2026-01-12 12:52:27,129 - INFO - 🎯 Squad spam cycle 29/30 completed for UID: 2565553713
+2026-01-12 12:52:27,639 - INFO - 🎯 Squad spam cycle 30/30 completed for UID: 2565553713
+2026-01-12 12:52:33,984 - INFO - ✅ API Request 43bc6d3e: 5-squad for UID: 2565553713
+2026-01-12 12:52:33,986 - INFO - 127.0.0.1 - - [12/Jan/2026 12:52:33] "GET /5?uid=2565553713 HTTP/1.1" 200 -
+2026-01-12 12:52:35,644 - INFO - 📨 Processing: 5 for UID 2565553713 (Request: 43bc6d3e)
+2026-01-12 12:52:36,653 - INFO - ✅ Sent 5-player squad invite to 2565553713
+2026-01-12 12:52:42,660 - INFO - 🔙 Bot returned to solo mode.
